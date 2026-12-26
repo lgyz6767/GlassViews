@@ -1,0 +1,15 @@
+Package: com.lgyz.glassviews
+Name: Glass Views
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: 悬浮按钮 + 一键给任意视图铺液态玻璃（全局规则，不分应用）
+ 点悬浮圆按钮弹出菜单，用「拾取视图」直接点屏幕上的任意控件，就会把它的类名
+ 加进规则列表并立刻铺上 LiquidGlass 的玻璃；规则是全局一份，所有 App 共用，
+ 不按应用分开保存。
+ .
+ 需要 LiquidGlass（com.nya.liquidglass）：先在 Sileo / Cydia / Zebra 添加源
+ https://repo.nya.lol/ 安装 LiquidGlass，再装本插件。
+Maintainer: lgyz
+Author: lgyz
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | com.opa334.ellekit, firmware (>= 15.0), preferenceloader, com.nya.liquidglass
